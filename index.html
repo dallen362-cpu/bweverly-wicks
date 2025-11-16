@@ -1,0 +1,1882 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Body Wellness Connection | Beverly Anne Bond Wicks, APRN | Interactive Medicine | Winter Park, FL</title>
+    <meta name="description" content="HIPAA & PCI DSS compliant Interactive Medicine powered by UCCPXaaS technology. Beverly Anne Bond Wicks, APRN provides adult health primary care in Winter Park, FL through traditional in-person visits and secure virtual consultations.">
+    <meta name="keywords" content="Interactive Medicine, HIPAA compliant telemedicine, UCCPXaaS, Beverly Wicks, Winter Park FL, adult health care, nurse practitioner, 6G network, blockchain healthcare">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap');
+        
+        * {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .gradient-bg-reverse {
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 25px 50px -12px rgba(102, 126, 234, 0.4);
+        }
+        
+        .phone-pulse {
+            animation: pulse 2.5s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { 
+                opacity: 1; 
+                transform: scale(1);
+            }
+            50% { 
+                opacity: 0.8; 
+                transform: scale(1.02);
+            }
+        }
+        
+        .animate-fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+        
+        .animate-slide-in-left {
+            animation: slideInLeft 0.8s ease-out;
+        }
+        
+        .animate-slide-in-right {
+            animation: slideInRight 0.8s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes fadeInUp {
+            from { 
+                opacity: 0; 
+                transform: translateY(30px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateY(0); 
+            }
+        }
+        
+        @keyframes slideInLeft {
+            from { 
+                opacity: 0; 
+                transform: translateX(-50px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateX(0); 
+            }
+        }
+        
+        @keyframes slideInRight {
+            from { 
+                opacity: 0; 
+                transform: translateX(50px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateX(0); 
+            }
+        }
+        
+        .hero-pattern {
+            background-color: #667eea;
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(118, 75, 162, 0.3) 0%, transparent 50%),
+                url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.08'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .glow {
+            box-shadow: 0 0 30px rgba(102, 126, 234, 0.5);
+        }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        /* Mobile Menu Styles */
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.3s ease-in-out;
+        }
+        
+        .mobile-menu.active {
+            transform: translateX(0);
+        }
+        
+        /* Hamburger Animation */
+        .hamburger span {
+            transition: all 0.3s ease-in-out;
+        }
+        
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+        
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -6px);
+        }
+        
+        /* Enhanced Gradient Backgrounds */
+        .gradient-purple-blue {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+        }
+        
+        .gradient-blue-purple {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+        
+        /* Modern Card Styles */
+        .modern-card {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .modern-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s;
+        }
+        
+        .modern-card:hover::before {
+            left: 100%;
+        }
+        
+        /* Responsive Typography */
+        @media (max-width: 640px) {
+            h1 { font-size: 2.5rem !important; }
+            h2 { font-size: 2rem !important; }
+            h3 { font-size: 1.5rem !important; }
+        }
+        
+        /* Enhanced Button Styles */
+        .btn-primary {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+        
+        .btn-primary:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+        
+        /* Parallax Effect */
+        .parallax {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        
+        /* Loading Animation for Images */
+        .lazy-load {
+            opacity: 0;
+            transition: opacity 0.5s;
+        }
+        
+        .lazy-load.loaded {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50 top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <i class="fas fa-heartbeat text-4xl gradient-text floating"></i>
+                    <div class="ml-3">
+                        <div class="text-xl sm:text-2xl font-bold gradient-text">Body Wellness Connection</div>
+                        <div class="text-xs text-gray-600">Powered by UCCPXaaS Technology</div>
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center space-x-6 xl:space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-purple-600 transition font-medium">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-purple-600 transition font-medium">About</a>
+                    <a href="#interactive-medicine" class="text-gray-700 hover:text-purple-600 transition font-medium">Interactive Medicine</a>
+                    <a href="#technology" class="text-gray-700 hover:text-purple-600 transition font-medium">Technology</a>
+                    <a href="#beverly" class="text-gray-700 hover:text-purple-600 transition font-medium">Meet Beverly</a>
+                    <a href="#contact" class="gradient-bg text-white px-6 py-2 rounded-full hover:opacity-90 transition btn-primary font-semibold">
+                        Contact Us
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button class="lg:hidden hamburger flex flex-col justify-center items-center w-10 h-10 space-y-1.5" id="mobile-menu-button">
+                    <span class="block w-6 h-0.5 bg-gray-700"></span>
+                    <span class="block w-6 h-0.5 bg-gray-700"></span>
+                    <span class="block w-6 h-0.5 bg-gray-700"></span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu fixed top-0 right-0 h-screen w-full sm:w-80 bg-gradient-to-br from-purple-600 to-blue-600 shadow-2xl z-50 p-8" id="mobile-menu">
+            <button class="absolute top-6 right-6 text-white text-3xl" id="close-menu">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="flex flex-col space-y-6 mt-16">
+                <a href="#home" class="text-white text-xl font-semibold hover:text-purple-200 transition mobile-menu-link">
+                    <i class="fas fa-home mr-3"></i>Home
+                </a>
+                <a href="#about" class="text-white text-xl font-semibold hover:text-purple-200 transition mobile-menu-link">
+                    <i class="fas fa-info-circle mr-3"></i>About
+                </a>
+                <a href="#interactive-medicine" class="text-white text-xl font-semibold hover:text-purple-200 transition mobile-menu-link">
+                    <i class="fas fa-laptop-medical mr-3"></i>Interactive Medicine
+                </a>
+                <a href="#technology" class="text-white text-xl font-semibold hover:text-purple-200 transition mobile-menu-link">
+                    <i class="fas fa-satellite mr-3"></i>Technology
+                </a>
+                <a href="#beverly" class="text-white text-xl font-semibold hover:text-purple-200 transition mobile-menu-link">
+                    <i class="fas fa-user-md mr-3"></i>Meet Beverly
+                </a>
+                <a href="#contact" class="text-white text-xl font-semibold hover:text-purple-200 transition mobile-menu-link">
+                    <i class="fas fa-envelope mr-3"></i>Contact
+                </a>
+                <div class="pt-6 border-t border-white border-opacity-30">
+                    <a href="tel:8446102639" class="block bg-white text-purple-600 px-6 py-3 rounded-full text-center font-bold hover:bg-purple-50 transition">
+                        <i class="fas fa-phone mr-2"></i>844-610-BODY
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-pattern pt-32 pb-20 lg:pt-40 lg:pb-32 text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center animate-fade-in">
+                <div class="inline-block glass-effect rounded-full px-4 py-2 mb-6 animate-fade-in-up">
+                    <span class="text-sm font-semibold uppercase tracking-wide">🏥 Next-Generation Healthcare</span>
+                </div>
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
+                    The Future of<br class="hidden sm:block"/> Healthcare Is Here
+                </h1>
+                <p class="text-lg sm:text-xl md:text-2xl mb-4 text-purple-100">
+                    Traditional In-Person Care Enhanced by Revolutionary Interactive Medicine
+                </p>
+                <p class="text-base sm:text-lg md:text-xl mb-8 text-purple-200 max-w-4xl mx-auto">
+                    Powered by UCCPXaaS: Military-Grade 6G Network | Web 3.0 Blockchain Integration<br class="hidden sm:block"/>
+                    HIPAA & PCI DSS Compliant | Real-Time Collaborative Communications
+                </p>
+                
+                <!-- Phone Number - Prominent Display -->
+                <div class="glass-effect rounded-2xl p-6 sm:p-8 max-w-2xl mx-auto mb-8 phone-pulse glow">
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <i class="fas fa-phone-volume text-4xl sm:text-5xl"></i>
+                        <div class="text-center sm:text-left">
+                            <div class="text-xs sm:text-sm uppercase tracking-wide mb-1">Call or Text Us Now</div>
+                            <a href="tel:8446102639" class="text-3xl sm:text-4xl md:text-5xl font-bold hover:text-purple-200 transition block">
+                                844-610-BODY
+                            </a>
+                            <div class="flex items-center justify-center sm:justify-start gap-3 sm:gap-4 mt-2 text-xs sm:text-sm flex-wrap">
+                                <span><i class="fas fa-phone mr-2"></i>Voice Calls</span>
+                                <span><i class="fas fa-sms mr-2"></i>TEXT/SMS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="#interactive-medicine" class="w-full sm:w-auto bg-white text-purple-700 px-6 sm:px-8 py-3 sm:py-4 rounded-full text-base sm:text-lg font-semibold hover:bg-purple-50 transition shadow-xl btn-primary">
+                        <i class="fas fa-video mr-2"></i>Discover Interactive Medicine
+                    </a>
+                    <a href="#contact" class="w-full sm:w-auto border-2 border-white text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full text-base sm:text-lg font-semibold hover:bg-white hover:text-purple-700 transition">
+                        <i class="fas fa-calendar-check mr-2"></i>Schedule Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Medicine Section -->
+    <section id="interactive-medicine" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 gradient-text">
+                    What Is Interactive Medicine?
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Interactive Medicine represents the cutting edge of healthcare delivery—real-time, two-way communication 
+                    between you and your healthcare provider, combining advanced technology with personalized attention.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <h3 class="text-3xl font-bold mb-6 text-gray-800">
+                        Beyond Traditional Telemedicine
+                    </h3>
+                    <div class="space-y-4 text-gray-600 text-lg">
+                        <p>
+                            <strong class="text-purple-600">Interactive Medicine</strong> is a specific type of telemedicine focused 
+                            on <strong>real-time, two-way synchronous communication</strong> between patient and healthcare provider. 
+                            Unlike simple phone consultations or delayed message systems, Interactive Medicine creates live encounters 
+                            that replicate the quality and depth of in-person visits.
+                        </p>
+                        <p>
+                            Within the telemedicine framework, there are three main categories:
+                        </p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i class="fas fa-video text-purple-600 mt-1 mr-3 text-xl"></i>
+                                <span><strong>Interactive Medicine (Real-Time Visits):</strong> Live, two-way video or audio 
+                                consultations where patient and clinician communicate simultaneously</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-heartbeat text-gray-400 mt-1 mr-3 text-xl"></i>
+                                <span><strong>Remote Monitoring:</strong> Continuous data collection from devices sent for 
+                                later review (not real-time interaction)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-envelope text-gray-400 mt-1 mr-3 text-xl"></i>
+                                <span><strong>Store-and-Forward:</strong> Sending images or records for asynchronous review 
+                                (no live conversation)</span>
+                            </li>
+                        </ul>
+                        <p class="bg-purple-50 p-4 rounded-lg border-l-4 border-purple-600">
+                            <strong>Key Distinction:</strong> Interactive Medicine is the only telemedicine type that allows 
+                            immediate, dynamic assessment, follow-up questioning on the spot, and real-time decision-making 
+                            during the encounter—just like a traditional office visit.
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-purple-50 to-blue-50 p-8 rounded-2xl shadow-xl">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-video text-6xl text-purple-600 mb-4"></i>
+                        <h4 class="text-2xl font-bold text-gray-800">What Interactive Medicine Enables</h4>
+                        <p class="text-sm text-gray-600 mt-2">
+                            <i class="fas fa-shield-alt text-green-600 mr-2"></i>
+                            HIPAA Compliant | End-to-End Encrypted
+                        </p>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="bg-white p-4 rounded-lg shadow">
+                            <div class="flex items-start">
+                                <i class="fas fa-comments text-purple-500 text-2xl mr-3 mt-1"></i>
+                                <div>
+                                    <div class="font-semibold text-gray-800">Live History-Taking</div>
+                                    <div class="text-sm text-gray-600">Ask and answer questions in real-time, clarify symptoms immediately</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow">
+                            <div class="flex items-start">
+                                <i class="fas fa-search text-blue-500 text-2xl mr-3 mt-1"></i>
+                                <div>
+                                    <div class="font-semibold text-gray-800">Limited Physical Examination</div>
+                                    <div class="text-sm text-gray-600">Provider can observe movement, guide specific maneuvers, assess appearance</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow">
+                            <div class="flex items-start">
+                                <i class="fas fa-clipboard-check text-green-500 text-2xl mr-3 mt-1"></i>
+                                <div>
+                                    <div class="font-semibold text-gray-800">Immediate Clinical Feedback</div>
+                                    <div class="text-sm text-gray-600">Discuss results, adjust medications, create treatment plans on the spot</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow">
+                            <div class="flex items-start">
+                                <i class="fas fa-shield-alt text-red-500 text-2xl mr-3 mt-1"></i>
+                                <div>
+                                    <div class="font-semibold text-gray-800">Safety & Triage</div>
+                                    <div class="text-sm text-gray-600">Real-time risk assessment, immediate direction to emergency care if needed</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive vs Traditional Comparison -->
+            <div class="bg-gradient-to-r from-purple-600 to-blue-600 rounded-2xl p-8 md:p-12 text-white">
+                <h3 class="text-3xl font-bold mb-8 text-center">Interactive Medicine vs. Traditional Telemedicine</h3>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-xl p-6">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-phone text-4xl mb-2"></i>
+                            <h4 class="font-bold text-lg">Traditional Telemedicine</h4>
+                        </div>
+                        <ul class="space-y-2 text-sm">
+                            <li>• Phone-only consultations</li>
+                            <li>• Limited visual assessment</li>
+                            <li>• One-way communication</li>
+                            <li>• Basic health questions</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white text-gray-800 rounded-xl p-6 shadow-2xl transform scale-105">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-laptop-medical text-4xl text-purple-600 mb-2"></i>
+                            <h4 class="font-bold text-lg gradient-text">Interactive Medicine</h4>
+                        </div>
+                        <ul class="space-y-2 text-sm">
+                            <li>• <strong>Live HD video conferencing</strong></li>
+                            <li>• <strong>Real-time assessments</strong></li>
+                            <li>• <strong>Two-way interaction</strong></li>
+                            <li>• <strong>Comprehensive evaluations</strong></li>
+                            <li>• <strong>Immediate diagnosis & treatment</strong></li>
+                        </ul>
+                    </div>
+                    <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-xl p-6">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-envelope text-4xl mb-2"></i>
+                            <h4 class="font-bold text-lg">Store-and-Forward</h4>
+                        </div>
+                        <ul class="space-y-2 text-sm">
+                            <li>• Delayed responses</li>
+                            <li>• Asynchronous communication</li>
+                            <li>• Limited interaction</li>
+                            <li>• No real-time feedback</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- When Interactive Medicine is Preferred -->
+            <div class="mt-16">
+                <h3 class="text-4xl font-bold mb-8 text-center gradient-text">
+                    When Interactive Medicine is Essential
+                </h3>
+                <p class="text-xl text-center text-gray-600 mb-12 max-w-4xl mx-auto">
+                    Interactive Medicine is preferred when conditions require immediate conversation, dynamic assessment, 
+                    or real-time decision-making. Here are the clinical scenarios where live, two-way communication 
+                    provides superior care:
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Acute and Urgent Conditions -->
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border-t-4 border-red-500">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-exclamation-triangle text-4xl text-red-500 mr-4"></i>
+                            <h4 class="text-2xl font-bold text-gray-800">Acute & Urgent Conditions</h4>
+                        </div>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <i class="fas fa-heartbeat text-red-500 mr-3 mt-1"></i>
+                                <span>New chest pain, shortness of breath, or neurologic symptoms (weakness, confusion, speech changes)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-lungs text-red-500 mr-3 mt-1"></i>
+                                <span>Acute worsening of chronic diseases (heart failure, asthma, severe hypertension)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-ambulance text-red-500 mr-3 mt-1"></i>
+                                <span>Immediate triage and possible direction to emergency care</span>
+                            </li>
+                        </ul>
+                        <p class="mt-4 text-sm text-gray-600 italic">
+                            Real-time interaction is far safer than asynchronous messages for urgent symptoms that cannot wait hours or days.
+                        </p>
+                    </div>
+
+                    <!-- Mental Health -->
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border-t-4 border-blue-500">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-brain text-4xl text-blue-500 mr-4"></i>
+                            <h4 class="text-2xl font-bold text-gray-800">Mental Health & Behavioral Care</h4>
+                        </div>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <i class="fas fa-user-friends text-blue-500 mr-3 mt-1"></i>
+                                <span>Depression, anxiety, bipolar disorder, PTSD, substance-use disorders</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-hand-holding-heart text-blue-500 mr-3 mt-1"></i>
+                                <span>Therapeutic rapport, active listening, nuanced risk assessment</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-life-ring text-blue-500 mr-3 mt-1"></i>
+                                <span>Crisis situations (suicidal ideation, panic attacks, severe agitation)</span>
+                            </li>
+                        </ul>
+                        <p class="mt-4 text-sm text-gray-600 italic">
+                            Mental health care depends on live interaction for safety assessment and moment-to-moment therapeutic response.
+                        </p>
+                    </div>
+
+                    <!-- Guided Physical Exam -->
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border-t-4 border-green-500">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-walking text-4xl text-green-500 mr-4"></i>
+                            <h4 class="text-2xl font-bold text-gray-800">Conditions Needing Guided Exam</h4>
+                        </div>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <i class="fas fa-bone text-green-500 mr-3 mt-1"></i>
+                                <span>Musculoskeletal complaints (back pain, joint injuries, gait problems, neurologic deficits)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-head-side-cough text-green-500 mr-3 mt-1"></i>
+                                <span>ENT or respiratory issues requiring observation of breathing pattern, speech, facial swelling</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-eye text-green-500 mr-3 mt-1"></i>
+                                <span>Provider watches movement, guides specific maneuvers, adjusts questions based on what is seen</span>
+                            </li>
+                        </ul>
+                        <p class="mt-4 text-sm text-gray-600 italic">
+                            Live video enables clinicians to observe and guide physical assessments that photos or messages cannot capture.
+                        </p>
+                    </div>
+
+                    <!-- Complex Patients -->
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border-t-4 border-purple-500">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-user-md text-4xl text-purple-500 mr-4"></i>
+                            <h4 class="text-2xl font-bold text-gray-800">Complex & Multimorbid Patients</h4>
+                        </div>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <i class="fas fa-pills text-purple-500 mr-3 mt-1"></i>
+                                <span>Multiple chronic conditions requiring medication reconciliation and priority negotiation</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-user-clock text-purple-500 mr-3 mt-1"></i>
+                                <span>Frail older adults or cognitively impaired patients needing caregiver involvement</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-clipboard-list text-purple-500 mr-3 mt-1"></i>
+                                <span>Assessing function, safety (falls risk, medication adherence), and adjusting plans immediately</span>
+                            </li>
+                        </ul>
+                        <p class="mt-4 text-sm text-gray-600 italic">
+                            Complex care coordination requires interactive discussion to reconcile medications and negotiate treatment changes.
+                        </p>
+                    </div>
+
+                    <!-- Sensitive Discussions -->
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border-t-4 border-orange-500">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-comments text-4xl text-orange-500 mr-4"></i>
+                            <h4 class="text-2xl font-bold text-gray-800">Sensitive or Nuanced Discussions</h4>
+                        </div>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <i class="fas fa-file-medical text-orange-500 mr-3 mt-1"></i>
+                                <span>Breaking significant news (new diagnosis, serious test results)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-balance-scale text-orange-500 mr-3 mt-1"></i>
+                                <span>Discussing major treatment choices (surgery vs. conservative care, biologic therapy)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-dove text-orange-500 mr-3 mt-1"></i>
+                                <span>Advance care planning, end-of-life discussions, complex informed consent</span>
+                            </li>
+                        </ul>
+                        <p class="mt-4 text-sm text-gray-600 italic">
+                            These conversations require real-time communication, emotional support, and immediate ability to check understanding.
+                        </p>
+                    </div>
+
+                    <!-- Pediatric Care -->
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border-t-4 border-pink-500">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-baby text-4xl text-pink-500 mr-4"></i>
+                            <h4 class="text-2xl font-bold text-gray-800">Pediatric & Caregiver-Heavy Scenarios</h4>
+                        </div>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <i class="fas fa-temperature-high text-pink-500 mr-3 mt-1"></i>
+                                <span>Sick infants, high fevers with concerning signs, breathing problems, behavior changes</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-child text-pink-500 mr-3 mt-1"></i>
+                                <span>Allows clinician to see the child, observe interactions, guide caregivers through specific checks</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-graduation-cap text-pink-500 mr-3 mt-1"></i>
+                                <span>Developmental, behavioral concerns (ADHD, autism, school refusal) requiring collaborative problem-solving</span>
+                            </li>
+                        </ul>
+                        <p class="mt-4 text-sm text-gray-600 italic">
+                            Pediatric assessments benefit from real-time observation and the ability to guide parents through examinations.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Summary Box -->
+                <div class="mt-12 bg-gradient-to-r from-purple-50 to-blue-50 border-2 border-purple-300 rounded-2xl p-8">
+                    <h4 class="text-2xl font-bold mb-4 text-gray-800 text-center">The Interactive Medicine Advantage</h4>
+                    <p class="text-lg text-gray-700 text-center max-w-4xl mx-auto">
+                        While store-and-forward telemedicine works well for stable, non-urgent conditions with clear documentation, 
+                        <strong class="text-purple-700">Interactive Medicine is essential when uncertainty, risk, or complexity is higher</strong>. 
+                        Real-time, two-way communication ensures immediate triage, dynamic assessment, and responsive care that keeps you safe 
+                        and well-informed throughout your healthcare journey.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- UCCPXaaS Technology Section -->
+    <section id="technology" class="py-20 bg-gradient-to-br from-gray-900 via-purple-900 to-blue-900 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute inset-0" style="background-image: url('data:image/svg+xml,%3Csvg width=\"60\" height=\"60\" viewBox=\"0 0 60 60\" xmlns=\"http://www.w3.org/2000/svg\"%3E%3Cg fill=\"none\" fill-rule=\"evenodd\"%3E%3Cg fill=\"%23ffffff\" fill-opacity=\"0.4\"%3E%3Cpath d=\"M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <div class="inline-block bg-white bg-opacity-10 backdrop-blur-lg rounded-full px-6 py-2 mb-6">
+                    <span class="text-sm font-semibold uppercase tracking-wide">Next-Generation Technology</span>
+                </div>
+                <h2 class="text-4xl md:text-6xl font-bold mb-6">
+                    Powered by UCCPXaaS
+                </h2>
+                <p class="text-xl md:text-2xl text-purple-100 max-w-4xl mx-auto">
+                    Unified Collaborative Communications Platform as a Service<br/>
+                    The Future of Integrated Healthcare Delivery
+                </p>
+            </div>
+
+            <!-- Technology Overview -->
+            <div class="grid md:grid-cols-2 gap-12 mb-16">
+                <div class="bg-white bg-opacity-5 backdrop-blur-lg rounded-2xl p-8 border border-white border-opacity-20">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-satellite-dish text-5xl text-blue-300 mr-4"></i>
+                        <h3 class="text-3xl font-bold">Military-Grade Infrastructure</h3>
+                    </div>
+                    <p class="text-lg text-purple-100 mb-6">
+                        Our Interactive Medicine platform operates on a fully encrypted, uninterruptable satellite-based 
+                        6G network—the same technology powering critical national infrastructure and replacing outdated 
+                        physical copper telephone lines with unlimited bandwidth, end-to-end encrypted communications.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-shield-alt text-green-300 mr-3 mt-1"></i>
+                            <span>Military-grade end-to-end encryption exceeding HIPAA and PCI DSS requirements</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-certificate text-yellow-300 mr-3 mt-1"></i>
+                            <span>HIPAA compliant platform protecting all protected health information (PHI)</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-credit-card text-blue-300 mr-3 mt-1"></i>
+                            <span>PCI DSS Level 1 compliant for secure payment processing and financial transactions</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-infinity text-blue-300 mr-3 mt-1"></i>
+                            <span>Unlimited bandwidth for HD video and real-time data transmission</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-satellite text-purple-300 mr-3 mt-1"></i>
+                            <span>Satellite-based reliability—unaffected by ground infrastructure failures</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-lock text-yellow-300 mr-3 mt-1"></i>
+                            <span>Protected against cyber threats detected on legacy 5G platforms</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white bg-opacity-5 backdrop-blur-lg rounded-2xl p-8 border border-white border-opacity-20">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-network-wired text-5xl text-purple-300 mr-4"></i>
+                        <h3 class="text-3xl font-bold">Web 3.0 Blockchain Integration</h3>
+                    </div>
+                    <p class="text-lg text-purple-100 mb-6">
+                        Built on programmable telecommunications technology linked directly to Web 3.0 blockchain 
+                        infrastructure, ensuring secure, immutable health records and seamless integration across 
+                        all care settings—from virtual visits to in-person consultations—while maintaining full 
+                        HIPAA and PCI DSS compliance.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-cubes text-blue-300 mr-3 mt-1"></i>
+                            <span>Blockchain-secured medical records accessible across platforms with HIPAA-compliant access controls</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-sync text-green-300 mr-3 mt-1"></i>
+                            <span>Real-time synchronization between virtual and in-person visits</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-fingerprint text-purple-300 mr-3 mt-1"></i>
+                            <span>Immutable audit trail for complete healthcare transparency and regulatory compliance</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-globe text-yellow-300 mr-3 mt-1"></i>
+                            <span>Interoperable with healthcare systems nationwide while maintaining data sovereignty</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-user-shield text-green-300 mr-3 mt-1"></i>
+                            <span>Patient-controlled access with cryptographic key management</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Unified Collaborative Communications -->
+            <div class="bg-gradient-to-r from-purple-600 to-blue-600 rounded-3xl p-12 shadow-2xl">
+                <h3 class="text-4xl font-bold mb-8 text-center">Unified Collaborative Communications: The Best of Both Worlds</h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-6">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-video text-4xl text-blue-200 mr-4"></i>
+                            <h4 class="text-2xl font-bold">Interactive Medicine Sessions</h4>
+                        </div>
+                        <ul class="space-y-3 text-purple-100">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mr-3 mt-1"></i>
+                                <span>Real-time HD video consultations from anywhere</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mr-3 mt-1"></i>
+                                <span>Instant access to complete medical history and records</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mr-3 mt-1"></i>
+                                <span>Screen sharing for reviewing test results and imaging</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mr-3 mt-1"></i>
+                                <span>Digital prescription delivery and pharmacy coordination</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mr-3 mt-1"></i>
+                                <span>Seamless scheduling for follow-up in-person visits when needed</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-6">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-hospital-user text-4xl text-green-200 mr-4"></i>
+                            <h4 class="text-2xl font-bold">Traditional In-Person Visits</h4>
+                        </div>
+                        <ul class="space-y-3 text-purple-100">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mr-3 mt-1"></i>
+                                <span>Face-to-face consultations at our Winter Park office</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mr-3 mt-1"></i>
+                                <span>Comprehensive physical examinations and diagnostics</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mr-3 mt-1"></i>
+                                <span>In-office procedures and advanced wound care</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mr-3 mt-1"></i>
+                                <span>Full access to integrated Interactive Medicine history</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mr-3 mt-1"></i>
+                                <span>Continuity across all care settings via unified platform</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="text-center bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-8">
+                    <i class="fas fa-infinity text-6xl text-yellow-300 mb-4"></i>
+                    <h4 class="text-2xl font-bold mb-4">Seamless Integration Across All Settings</h4>
+                    <p class="text-lg text-purple-100 max-w-3xl mx-auto">
+                        Whether you're connecting via Interactive Medicine or visiting in person, our UCCPXaaS platform 
+                        ensures complete continuity of care. Every interaction—virtual or physical—updates your unified 
+                        health record in real-time, so Beverly has complete context regardless of how you choose to connect.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Technology Advantages -->
+            <div class="mt-16 grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-full w-24 h-24 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-rocket text-5xl text-blue-300"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Programmable Telecom</h4>
+                    <p class="text-purple-100">
+                        Next-generation programmable telecommunications directly linked to satellite networks, 
+                        defining the 4th Industrial Revolution in healthcare delivery.
+                    </p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-full w-24 h-24 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-cloud text-5xl text-purple-300"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Platform as a Service</h4>
+                    <p class="text-purple-100">
+                        Cloud-based infrastructure that scales infinitely, ensuring consistent performance 
+                        whether serving one patient or thousands simultaneously.
+                    </p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-full w-24 h-24 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shield-virus text-5xl text-green-300"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Future-Proof Security</h4>
+                    <p class="text-purple-100">
+                        Protected against emerging cyber threats with the same technology securing critical 
+                        national infrastructure and government communications.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Compliance & Security Certifications -->
+            <div class="mt-16 bg-white bg-opacity-5 backdrop-blur-lg rounded-3xl p-12 border border-white border-opacity-20">
+                <div class="text-center mb-12">
+                    <i class="fas fa-certificate text-6xl text-yellow-300 mb-4"></i>
+                    <h3 class="text-4xl font-bold mb-4">Industry-Leading Compliance & Security</h3>
+                    <p class="text-xl text-purple-100 max-w-3xl mx-auto">
+                        Our UCCPXaaS platform meets and exceeds the most stringent regulatory requirements 
+                        for healthcare and financial data protection.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-8">
+                        <div class="flex items-center mb-6">
+                            <i class="fas fa-hospital-shield text-5xl text-green-300 mr-4"></i>
+                            <div>
+                                <h4 class="text-2xl font-bold">HIPAA Compliance</h4>
+                                <p class="text-sm text-purple-200">Health Insurance Portability and Accountability Act</p>
+                            </div>
+                        </div>
+                        <div class="space-y-3 text-purple-100">
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-green-300 mr-3 mt-1"></i>
+                                <span>Full compliance with HIPAA Privacy Rule protecting all patient health information (PHI)</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-green-300 mr-3 mt-1"></i>
+                                <span>HIPAA Security Rule implementation with administrative, physical, and technical safeguards</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-green-300 mr-3 mt-1"></i>
+                                <span>Business Associate Agreements (BAA) in place with all third-party vendors</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-green-300 mr-3 mt-1"></i>
+                                <span>End-to-end encryption of all electronic protected health information (ePHI)</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-green-300 mr-3 mt-1"></i>
+                                <span>Audit controls and access logs for complete accountability and transparency</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-green-300 mr-3 mt-1"></i>
+                                <span>Regular risk assessments and security updates to maintain compliance</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-8">
+                        <div class="flex items-center mb-6">
+                            <i class="fas fa-credit-card text-5xl text-blue-300 mr-4"></i>
+                            <div>
+                                <h4 class="text-2xl font-bold">PCI DSS Compliance</h4>
+                                <p class="text-sm text-purple-200">Payment Card Industry Data Security Standard</p>
+                            </div>
+                        </div>
+                        <div class="space-y-3 text-purple-100">
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-blue-300 mr-3 mt-1"></i>
+                                <span>PCI DSS Level 1 compliance—the highest and most stringent security level</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-blue-300 mr-3 mt-1"></i>
+                                <span>Secure payment processing protecting all credit card and financial information</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-blue-300 mr-3 mt-1"></i>
+                                <span>Tokenization and encryption of payment card data in transit and at rest</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-blue-300 mr-3 mt-1"></i>
+                                <span>Network segmentation isolating payment systems from other infrastructure</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-blue-300 mr-3 mt-1"></i>
+                                <span>Regular vulnerability scans and penetration testing by certified assessors</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-blue-300 mr-3 mt-1"></i>
+                                <span>Multi-factor authentication and role-based access controls</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-8 bg-gradient-to-r from-green-500 to-blue-500 rounded-2xl p-6 text-center">
+                    <div class="flex items-center justify-center gap-8 flex-wrap">
+                        <div class="flex items-center">
+                            <i class="fas fa-award text-4xl text-white mr-3"></i>
+                            <div class="text-left">
+                                <div class="font-bold text-xl text-white">256-bit AES Encryption</div>
+                                <div class="text-sm text-green-100">Military-grade security standard</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-key text-4xl text-white mr-3"></i>
+                            <div class="text-left">
+                                <div class="font-bold text-xl text-white">Zero-Knowledge Architecture</div>
+                                <div class="text-sm text-blue-100">Your data, your control</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-sync-alt text-4xl text-white mr-3"></i>
+                            <div class="text-left">
+                                <div class="font-bold text-xl text-white">24/7 Security Monitoring</div>
+                                <div class="text-sm text-green-100">Real-time threat detection</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hybrid Care Model Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 gradient-text">
+                    The Hybrid Care Model: Your Choice, Your Convenience
+                </h2>
+                <p class="text-xl text-gray-600 max-w-4xl mx-auto">
+                    Beverly Anne Bond Wicks specializes in <strong>traditional in-person care</strong> at our Winter Park office 
+                    while leveraging advanced UCCPXaaS technology to offer Interactive Medicine when it best serves your needs. 
+                    You choose how to connect—we ensure excellence either way.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <h3 class="text-3xl font-bold mb-6 text-gray-800">Primary Focus: In-Person Excellence</h3>
+                    <p class="text-lg text-gray-700 mb-6">
+                        Our Winter Park office at 2828 Casa Aloma Way serves as the primary hub for comprehensive 
+                        adult health primary care. Beverly specializes in traditional face-to-face consultations where 
+                        the full scope of physical examination, diagnostic procedures, and hands-on care can be delivered.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="bg-purple-50 border-l-4 border-purple-600 p-4 rounded-r-lg">
+                            <div class="flex items-start">
+                                <i class="fas fa-clinic-medical text-purple-600 text-2xl mr-4 mt-1"></i>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 mb-1">Comprehensive Physical Exams</h4>
+                                    <p class="text-gray-700 text-sm">Complete head-to-toe assessments, vital sign monitoring, and thorough clinical evaluations</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-purple-50 border-l-4 border-purple-600 p-4 rounded-r-lg">
+                            <div class="flex items-start">
+                                <i class="fas fa-syringe text-purple-600 text-2xl mr-4 mt-1"></i>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 mb-1">In-Office Procedures</h4>
+                                    <p class="text-gray-700 text-sm">Wound care, injections, minor procedures, and diagnostic testing</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-purple-50 border-l-4 border-purple-600 p-4 rounded-r-lg">
+                            <div class="flex items-start">
+                                <i class="fas fa-user-md text-purple-600 text-2xl mr-4 mt-1"></i>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 mb-1">Personal Connection</h4>
+                                    <p class="text-gray-700 text-sm">The irreplaceable value of in-person interaction, physical touch, and direct observation</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-3xl font-bold mb-6 text-gray-800">Enhanced by Interactive Medicine</h3>
+                    <p class="text-lg text-gray-700 mb-6">
+                        Our UCCPXaaS-powered Interactive Medicine platform extends Beverly's care beyond the office walls, 
+                        providing real-time access when you need urgent consultation, routine follow-ups, or when distance 
+                        and mobility make in-person visits challenging.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="bg-blue-50 border-l-4 border-blue-600 p-4 rounded-r-lg">
+                            <div class="flex items-start">
+                                <i class="fas fa-clock text-blue-600 text-2xl mr-4 mt-1"></i>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 mb-1">Urgent Triage & Assessment</h4>
+                                    <p class="text-gray-700 text-sm">Immediate evaluation of acute symptoms with real-time decision-making</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-blue-50 border-l-4 border-blue-600 p-4 rounded-r-lg">
+                            <div class="flex items-start">
+                                <i class="fas fa-repeat text-blue-600 text-2xl mr-4 mt-1"></i>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 mb-1">Routine Follow-Ups</h4>
+                                    <p class="text-gray-700 text-sm">Medication adjustments, test result discussions, chronic disease monitoring</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-blue-50 border-l-4 border-blue-600 p-4 rounded-r-lg">
+                            <div class="flex items-start">
+                                <i class="fas fa-map-marked-alt text-blue-600 text-2xl mr-4 mt-1"></i>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 mb-1">Access Anywhere</h4>
+                                    <p class="text-gray-700 text-sm">Connect from home, work, or while traveling—maintaining continuity regardless of location</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Integration Flowchart -->
+            <div class="bg-gradient-to-br from-purple-50 to-blue-50 rounded-3xl p-12">
+                <h3 class="text-3xl font-bold mb-8 text-center text-gray-800">
+                    How UCCPXaaS Unifies Your Care Journey
+                </h3>
+                <div class="grid md:grid-cols-4 gap-6">
+                    <div class="bg-white rounded-xl p-6 shadow-lg text-center">
+                        <div class="bg-purple-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <span class="text-3xl font-bold text-purple-600">1</span>
+                        </div>
+                        <h4 class="font-bold text-gray-800 mb-2">Initial Contact</h4>
+                        <p class="text-sm text-gray-600">Call/text 844-610-BODY to schedule in-person or virtual</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-6 shadow-lg text-center">
+                        <div class="bg-blue-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <span class="text-3xl font-bold text-blue-600">2</span>
+                        </div>
+                        <h4 class="font-bold text-gray-800 mb-2">Your Choice</h4>
+                        <p class="text-sm text-gray-600">Select in-person visit OR Interactive Medicine session</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-6 shadow-lg text-center">
+                        <div class="bg-green-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <span class="text-3xl font-bold text-green-600">3</span>
+                        </div>
+                        <h4 class="font-bold text-gray-800 mb-2">Unified Platform</h4>
+                        <p class="text-sm text-gray-600">All interactions sync to your blockchain-secured health record</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-6 shadow-lg text-center">
+                        <div class="bg-orange-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <span class="text-3xl font-bold text-orange-600">4</span>
+                        </div>
+                        <h4 class="font-bold text-gray-800 mb-2">Continuous Care</h4>
+                        <p class="text-sm text-gray-600">Switch between virtual and in-person seamlessly as needs change</p>
+                    </div>
+                </div>
+
+                <div class="mt-12 text-center">
+                    <div class="bg-white rounded-2xl p-8 shadow-xl inline-block">
+                        <i class="fas fa-award text-6xl text-purple-600 mb-4"></i>
+                        <h4 class="text-2xl font-bold text-gray-800 mb-3">The Result: Uncompromising Care Quality</h4>
+                        <p class="text-lg text-gray-700 max-w-2xl">
+                            Whether you're sitting in our Winter Park office or connecting via secure video from across the state, 
+                            Beverly has instant access to your complete, up-to-date medical history. Every medication change, 
+                            every test result, every conversation—unified in one secure, blockchain-protected platform.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 gradient-text">Why Body Wellness Connection?</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    We combine advanced Interactive Medicine technology with specialized adult health expertise 
+                    to deliver comprehensive, accessible, patient-centered primary care.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl p-8 shadow-lg card-hover">
+                    <div class="text-center">
+                        <i class="fas fa-user-nurse text-5xl gradient-text mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">Adult Health Specialists</h3>
+                        <p class="text-gray-600">
+                            Focused exclusively on adult and older adult primary care with expertise in evaluating, 
+                            diagnosing, and managing both acute illnesses and chronic conditions unique to adult populations.
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl p-8 shadow-lg card-hover">
+                    <div class="text-center">
+                        <i class="fas fa-video text-5xl gradient-text mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">Real-Time Interactive Care</h3>
+                        <p class="text-gray-600">
+                            Live, two-way synchronous communication that enables immediate triage, dynamic assessment, 
+                            guided examinations, and responsive treatment—overcoming barriers of distance and mobility.
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl p-8 shadow-lg card-hover">
+                    <div class="text-center">
+                        <i class="fas fa-heart text-5xl gradient-text mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">Individualized Approach</h3>
+                        <p class="text-gray-600">
+                            Every patient receives personalized attention with treatment plans designed specifically for 
+                            their unique health needs, goals, and circumstances—from routine follow-ups to complex care coordination.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Benefits -->
+            <div class="mt-16 bg-white rounded-2xl p-8 shadow-xl">
+                <h3 class="text-2xl font-bold mb-8 text-center text-gray-800">
+                    The Benefits of Our Interactive Medicine Approach
+                </h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="flex items-start">
+                        <i class="fas fa-shield-virus text-purple-600 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Enhanced Access</h4>
+                            <p class="text-gray-600 text-sm">Overcome barriers related to distance, mobility, or time constraints</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-clock text-purple-600 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Improved Continuity</h4>
+                            <p class="text-gray-600 text-sm">Maintain ongoing care relationships regardless of location</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-handshake text-purple-600 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Personal Connection</h4>
+                            <p class="text-gray-600 text-sm">Face-to-face video interaction preserves therapeutic rapport</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-tachometer-alt text-purple-600 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Immediate Response</h4>
+                            <p class="text-gray-600 text-sm">Real-time triage and safety assessment for urgent concerns</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-home text-purple-600 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Comfort & Convenience</h4>
+                            <p class="text-gray-600 text-sm">Receive high-quality care from home, work, or while traveling</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-users text-purple-600 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Caregiver Inclusion</h4>
+                            <p class="text-gray-600 text-sm">Easy for family members to participate in care discussions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4th Industrial Revolution Banner -->
+            <div class="mt-16 bg-gradient-to-r from-purple-600 via-blue-600 to-indigo-600 rounded-3xl p-12 text-white text-center shadow-2xl">
+                <i class="fas fa-globe-americas text-6xl mb-6 opacity-80"></i>
+                <h3 class="text-3xl md:text-4xl font-bold mb-6">
+                    Welcome to the 4th Industrial Revolution in Healthcare
+                </h3>
+                <p class="text-xl text-purple-100 max-w-4xl mx-auto mb-6">
+                    Body Wellness Connection stands at the forefront of a transformative era where programmable telecommunications, 
+                    satellite networks, and blockchain technology converge to redefine healthcare delivery.
+                </p>
+                <div class="grid md:grid-cols-3 gap-8 mt-8">
+                    <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-xl p-6">
+                        <i class="fas fa-industry text-4xl mb-3"></i>
+                        <h4 class="font-bold text-lg mb-2">Infrastructure Revolution</h4>
+                        <p class="text-sm text-purple-100">
+                            Replacing outdated copper lines with unlimited-bandwidth satellite 6G networks—
+                            the foundation of modern healthcare communications
+                        </p>
+                    </div>
+                    <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-xl p-6">
+                        <i class="fas fa-brain text-4xl mb-3"></i>
+                        <h4 class="font-bold text-lg mb-2">Intelligent Integration</h4>
+                        <p class="text-sm text-purple-100">
+                            Real-time collaborative communications unifying virtual and physical care 
+                            through blockchain-secured, programmable platforms
+                        </p>
+                    </div>
+                    <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-xl p-6">
+                        <i class="fas fa-flag-usa text-4xl mb-3"></i>
+                        <h4 class="font-bold text-lg mb-2">National Security Grade</h4>
+                        <p class="text-sm text-purple-100">
+                            The same technology securing critical infrastructure and government communications—
+                            now protecting your health information
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beverly Wicks Section -->
+    <section id="beverly" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-fade-in">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6 gradient-text">
+                        Meet Beverly Anne Bond Wicks, APRN
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-6">
+                        <strong>Advanced Practice Registered Nurse</strong><br/>
+                        Adult Health Nurse Practitioner | Florida Licensed Through 2027
+                    </p>
+                    <div class="space-y-4 text-gray-700">
+                        <p class="text-lg leading-relaxed">
+                            Beverly Anne Bond Wicks is a Florida-licensed Advanced Practice Registered Nurse (APRN) who has dedicated 
+                            her career to providing accessible, patient-centered care through innovative Interactive Medicine. Practicing 
+                            in the Orlando and Altamonte Springs area, Beverly combines her expertise in adult health primary care with 
+                            cutting-edge technology to deliver exceptional, personalized healthcare.
+                        </p>
+                        <p class="text-lg leading-relaxed">
+                            As an Adult Health Nurse Practitioner, Beverly specializes in evaluating, diagnosing, and managing both 
+                            acute and chronic conditions in adults and older adults. Her practice encompasses comprehensive health 
+                            assessments, chronic disease management, medication reconciliation, preventive care, and wellness optimization. 
+                            Beverly's approach focuses on treating the whole person, ensuring every patient receives individualized 
+                            attention and evidence-based treatment strategies.
+                        </p>
+                        <p class="text-lg leading-relaxed">
+                            With her active Florida APRN license (valid through 2027), Beverly brings continuity of care and clinical 
+                            expertise to patients who face barriers related to distance, mobility, or time constraints. Her practice 
+                            particularly excels in managing complex, multimorbid patients and those requiring ongoing medication 
+                            management and therapeutic support.
+                        </p>
+                        <div class="bg-purple-50 border-l-4 border-purple-600 p-6 rounded-r-lg">
+                            <p class="italic text-gray-700">
+                                "My mission is to make exceptional healthcare accessible to everyone, everywhere. Through Interactive 
+                                Medicine, I can provide the same quality of personalized care whether you're at home, at work, or 
+                                traveling—breaking down barriers and putting your health first. Real-time, two-way communication 
+                                allows me to deliver the nuanced, responsive care that every patient deserves."
+                            </p>
+                            <p class="mt-2 font-semibold text-purple-700">— Beverly Anne Bond Wicks, APRN</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 space-y-4">
+                        <h3 class="text-2xl font-bold text-gray-800">Expertise & Credentials</h3>
+                        <div class="grid grid-cols-1 gap-3">
+                            <div class="flex items-center bg-gradient-to-r from-purple-50 to-white p-4 rounded-lg">
+                                <i class="fas fa-graduation-cap text-purple-600 text-2xl mr-4"></i>
+                                <span class="text-gray-700">Advanced Practice Registered Nurse (APRN)</span>
+                            </div>
+                            <div class="flex items-center bg-gradient-to-r from-purple-50 to-white p-4 rounded-lg">
+                                <i class="fas fa-certificate text-purple-600 text-2xl mr-4"></i>
+                                <span class="text-gray-700">Florida Licensed Nurse Practitioner (Valid Through 2027)</span>
+                            </div>
+                            <div class="flex items-center bg-gradient-to-r from-purple-50 to-white p-4 rounded-lg">
+                                <i class="fas fa-stethoscope text-purple-600 text-2xl mr-4"></i>
+                                <span class="text-gray-700">Adult Health Nurse Practitioner Specialist</span>
+                            </div>
+                            <div class="flex items-center bg-gradient-to-r from-purple-50 to-white p-4 rounded-lg">
+                                <i class="fas fa-laptop-medical text-purple-600 text-2xl mr-4"></i>
+                                <span class="text-gray-700">Interactive Medicine & Real-Time Telemedicine Certified</span>
+                            </div>
+                            <div class="flex items-center bg-gradient-to-r from-purple-50 to-white p-4 rounded-lg">
+                                <i class="fas fa-map-marker-alt text-purple-600 text-2xl mr-4"></i>
+                                <span class="text-gray-700">Serving Orlando & Altamonte Springs Communities</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="animate-fade-in">
+                    <div class="bg-gradient-to-br from-purple-600 to-blue-600 rounded-2xl p-8 text-white shadow-2xl">
+                        <h3 class="text-3xl font-bold mb-6 text-center">Why Choose Beverly Anne Bond Wicks?</h3>
+                        <div class="space-y-6">
+                            <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-xl p-6">
+                                <div class="flex items-start">
+                                    <i class="fas fa-award text-yellow-300 text-3xl mr-4 mt-1"></i>
+                                    <div>
+                                        <h4 class="font-bold text-lg mb-2">Specialized Adult Health Expertise</h4>
+                                        <p class="text-purple-100">
+                                            Advanced Practice Registered Nurse with specialized focus in adult health primary care, 
+                                            providing comprehensive evaluation, diagnosis, and management of acute and chronic conditions 
+                                            in adults and older adults.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-xl p-6">
+                                <div class="flex items-start">
+                                    <i class="fas fa-map-marked-alt text-green-300 text-3xl mr-4 mt-1"></i>
+                                    <div>
+                                        <h4 class="font-bold text-lg mb-2">Serving Central Florida</h4>
+                                        <p class="text-purple-100">
+                                            Practicing in the Orlando and Altamonte Springs area with convenient Interactive Medicine 
+                                            access that brings expert care directly to you, wherever you are in Central Florida and beyond.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-xl p-6">
+                                <div class="flex items-start">
+                                    <i class="fas fa-user-friends text-blue-300 text-3xl mr-4 mt-1"></i>
+                                    <div>
+                                        <h4 class="font-bold text-lg mb-2">Patient-Centered Care Philosophy</h4>
+                                        <p class="text-purple-100">
+                                            Committed to treating the whole person with individualized attention, clear communication, 
+                                            and collaborative decision-making that puts your health goals and preferences first.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-xl p-6">
+                                <div class="flex items-start">
+                                    <i class="fas fa-laptop-medical text-pink-300 text-3xl mr-4 mt-1"></i>
+                                    <div>
+                                        <h4 class="font-bold text-lg mb-2">Interactive Medicine Pioneer</h4>
+                                        <p class="text-purple-100">
+                                            Leveraging cutting-edge Interactive Medicine technology to provide real-time, high-quality 
+                                            care that overcomes barriers of distance, mobility, and time while maintaining the personal 
+                                            connection essential to excellent healthcare.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-xl p-6">
+                                <div class="flex items-start">
+                                    <i class="fas fa-balance-scale text-purple-300 text-3xl mr-4 mt-1"></i>
+                                    <div>
+                                        <h4 class="font-bold text-lg mb-2">Comprehensive Scope of Practice</h4>
+                                        <p class="text-purple-100">
+                                            From routine follow-ups and preventive care to complex chronic disease management and 
+                                            urgent triage, Beverly provides the full spectrum of adult primary care services with 
+                                            clinical expertise and compassion.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 text-center">
+                        <a href="tel:8446102639" class="gradient-bg text-white px-8 py-4 rounded-full text-lg font-semibold inline-block hover:opacity-90 transition shadow-xl">
+                            <i class="fas fa-phone mr-2"></i>
+                            Schedule with Beverly Today
+                        </a>
+                        <p class="mt-4 text-gray-600">
+                            <i class="fas fa-shield-alt text-purple-600 mr-2"></i>
+                            Florida Licensed APRN | Active Through 2027
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6 text-center gradient-text">Our Services</h2>
+            <p class="text-xl text-center text-gray-600 mb-12 max-w-3xl mx-auto">
+                Comprehensive adult health primary care delivered through Interactive Medicine, 
+                focusing on acute and chronic condition management for adults and older adults.
+            </p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover text-center">
+                    <i class="fas fa-heartbeat text-4xl text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Chronic Disease Management</h3>
+                    <p class="text-gray-600">Diabetes, hypertension, heart failure, COPD, and ongoing condition monitoring</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover text-center">
+                    <i class="fas fa-notes-medical text-4xl text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Preventive Care</h3>
+                    <p class="text-gray-600">Annual physicals, health screenings, wellness plans, preventive health strategies</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover text-center">
+                    <i class="fas fa-pills text-4xl text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Medication Management</h3>
+                    <p class="text-gray-600">Prescription optimization, medication reconciliation, polypharmacy review</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover text-center">
+                    <i class="fas fa-stethoscope text-4xl text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Acute Illness Care</h3>
+                    <p class="text-gray-600">Same-day triage, urgent symptoms, acute condition evaluation and treatment</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover text-center">
+                    <i class="fas fa-brain text-4xl text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Mental Health Support</h3>
+                    <p class="text-gray-600">Depression, anxiety, behavioral health, therapeutic counseling, risk assessment</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover text-center">
+                    <i class="fas fa-user-clock text-4xl text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Geriatric Care</h3>
+                    <p class="text-gray-600">Specialized care for older adults, frailty assessment, caregiver support</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover text-center">
+                    <i class="fas fa-comments-dollar text-4xl text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Routine Follow-Ups</h3>
+                    <p class="text-gray-600">Ongoing monitoring, test result discussions, treatment plan adjustments</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover text-center">
+                    <i class="fas fa-spa text-4xl text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Wellness Counseling</h3>
+                    <p class="text-gray-600">Lifestyle guidance, health education, disease prevention strategies</p>
+                </div>
+            </div>
+
+            <!-- Interactive Medicine Use Cases -->
+            <div class="mt-12 bg-white rounded-2xl p-8 shadow-xl">
+                <h3 class="text-2xl font-bold mb-6 text-center text-gray-800">
+                    What Interactive Medicine Enables in Your Care
+                </h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="flex items-start">
+                        <i class="fas fa-check-circle text-green-500 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Immediate Triage & Safety Assessment</h4>
+                            <p class="text-gray-600 text-sm">Real-time evaluation of urgent symptoms with immediate direction to emergency care if needed</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-check-circle text-green-500 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Guided Physical Assessments</h4>
+                            <p class="text-gray-600 text-sm">Watch movement, guide specific maneuvers, observe breathing and overall appearance</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-check-circle text-green-500 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Complex Care Coordination</h4>
+                            <p class="text-gray-600 text-sm">Reconcile multiple medications, negotiate treatment priorities, adjust plans interactively</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-check-circle text-green-500 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Therapeutic Support</h4>
+                            <p class="text-gray-600 text-sm">Active listening, rapport building, mental health counseling with nuanced risk assessment</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-check-circle text-green-500 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Sensitive Conversations</h4>
+                            <p class="text-gray-600 text-sm">Breaking news, discussing treatment options, advance care planning with emotional support</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-check-circle text-green-500 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Continuity of Care</h4>
+                            <p class="text-gray-600 text-sm">Overcome barriers related to distance, mobility, or time while maintaining personal connection</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl md:text-5xl font-bold mb-12 text-center gradient-text">Contact Us</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Information -->
+                <div class="space-y-8">
+                    <div class="bg-gradient-to-br from-purple-600 to-blue-600 rounded-2xl p-8 text-white shadow-2xl">
+                        <h3 class="text-2xl font-bold mb-6">Get In Touch</h3>
+                        
+                        <!-- Phone -->
+                        <div class="mb-6 pb-6 border-b border-white border-opacity-20">
+                            <div class="flex items-start">
+                                <i class="fas fa-phone-volume text-3xl mr-4 mt-1"></i>
+                                <div>
+                                    <div class="text-sm uppercase tracking-wide mb-2">Call or Text</div>
+                                    <a href="tel:8446102639" class="text-3xl font-bold hover:text-purple-200 transition block">
+                                        844-610-BODY
+                                    </a>
+                                    <div class="text-sm text-purple-100 mt-2">
+                                        (844) 610-2639
+                                    </div>
+                                    <div class="flex gap-4 mt-3">
+                                        <span class="bg-white bg-opacity-20 px-3 py-1 rounded-full text-xs">
+                                            <i class="fas fa-phone mr-1"></i>Voice
+                                        </span>
+                                        <span class="bg-white bg-opacity-20 px-3 py-1 rounded-full text-xs">
+                                            <i class="fas fa-sms mr-1"></i>TEXT/SMS
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Address -->
+                        <div class="mb-6 pb-6 border-b border-white border-opacity-20">
+                            <div class="flex items-start">
+                                <i class="fas fa-map-marker-alt text-3xl mr-4 mt-1"></i>
+                                <div>
+                                    <div class="text-sm uppercase tracking-wide mb-2">Location</div>
+                                    <a href="https://www.google.com/maps/search/?api=1&query=2828+Casa+Aloma+Way+Winter+Park+FL+32791" 
+                                       target="_blank" 
+                                       class="text-lg hover:text-purple-200 transition">
+                                        2828 Casa Aloma Way<br/>
+                                        Winter Park, FL 32791
+                                    </a>
+                                    <a href="https://www.google.com/maps/search/?api=1&query=2828+Casa+Aloma+Way+Winter+Park+FL+32791" 
+                                       target="_blank"
+                                       class="inline-block mt-3 bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm hover:bg-opacity-30 transition">
+                                        <i class="fas fa-directions mr-2"></i>Get Directions
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Hours -->
+                        <div>
+                            <div class="flex items-start">
+                                <i class="fas fa-clock text-3xl mr-4 mt-1"></i>
+                                <div>
+                                    <div class="text-sm uppercase tracking-wide mb-2">Hours</div>
+                                    <div class="text-lg">
+                                        By Appointment<br/>
+                                        <span class="text-sm text-purple-100">Interactive Medicine Available 24/7</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Contact -->
+                    <div class="bg-purple-50 rounded-2xl p-8">
+                        <h4 class="text-xl font-bold mb-4 text-gray-800">
+                            Why Choose Our Hybrid Care Model?
+                        </h4>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <i class="fas fa-hospital-user text-purple-600 mr-3 mt-1"></i>
+                                <span>Primary focus on traditional in-person care at our Winter Park office</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-video text-purple-600 mr-3 mt-1"></i>
+                                <span>Interactive Medicine available when distance or mobility is a barrier</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-satellite text-purple-600 mr-3 mt-1"></i>
+                                <span>UCCPXaaS: Military-grade 6G satellite network with unlimited bandwidth</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-shield-alt text-purple-600 mr-3 mt-1"></i>
+                                <span>HIPAA & PCI DSS compliant—exceeding all regulatory requirements</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-lock text-purple-600 mr-3 mt-1"></i>
+                                <span>256-bit military-grade encryption protecting health and payment data</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-cubes text-purple-600 mr-3 mt-1"></i>
+                                <span>Blockchain-secured records unified across all care settings</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-sync text-purple-600 mr-3 mt-1"></i>
+                                <span>Real-time synchronization between virtual and in-person visits</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-purple-600 mr-3 mt-1"></i>
+                                <span>Same quality care whether in-person or via Interactive Medicine</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Map -->
+                <div class="h-full min-h-[600px]">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.2656842859243!2d-81.33892132426904!3d28.593897675689893!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88e7680f8c8e8c8d%3A0x1234567890abcdef!2s2828%20Casa%20Aloma%20Way%2C%20Winter%20Park%2C%20FL%2032791!5e0!3m2!1sen!2sus!4v1234567890123"
+                        class="w-full h-full rounded-2xl shadow-xl"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="hero-pattern py-20 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                Ready to Experience Next-Generation Healthcare?
+            </h2>
+            <p class="text-xl mb-4 text-purple-100">
+                Choose traditional in-person care at our Winter Park office or connect via Interactive Medicine—
+                both seamlessly integrated through our advanced UCCPXaaS platform.
+            </p>
+            <p class="text-lg mb-8 text-purple-200">
+                HIPAA & PCI DSS Compliant | Military-Grade Security | Blockchain-Protected Records | Unlimited Bandwidth
+            </p>
+            
+            <div class="bg-white bg-opacity-20 backdrop-blur-lg rounded-2xl p-8 mb-8">
+                <a href="tel:8446102639" class="text-5xl font-bold hover:text-purple-200 transition">
+                    844-610-BODY
+                </a>
+                <div class="text-lg mt-4">
+                    <i class="fas fa-phone mr-2"></i>Call  |  
+                    <i class="fas fa-sms mx-2"></i>TEXT/SMS
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+                <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-xl p-6">
+                    <i class="fas fa-hospital-user text-4xl mb-3"></i>
+                    <h3 class="font-bold text-lg mb-2">In-Person Visits</h3>
+                    <p class="text-sm text-purple-100">2828 Casa Aloma Way<br/>Winter Park, FL 32791</p>
+                </div>
+                <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-xl p-6">
+                    <i class="fas fa-video text-4xl mb-3"></i>
+                    <h3 class="font-bold text-lg mb-2">Interactive Medicine</h3>
+                    <p class="text-sm text-purple-100">Secure HD Video<br/>Connect From Anywhere</p>
+                </div>
+            </div>
+
+            <p class="text-lg text-purple-100 mt-8">
+                <i class="fas fa-shield-alt mr-2"></i>
+                Your health is our priority. Unified care across all settings, powered by the most advanced technology available.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-heartbeat text-3xl gradient-text"></i>
+                        <div class="ml-2">
+                            <div class="font-bold text-lg">Body Wellness Connection</div>
+                            <div class="text-xs text-gray-400">Interactive Medicine Specialists</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm">
+                        Pioneering the future of healthcare through UCCPXaaS-powered Interactive Medicine seamlessly 
+                        integrated with traditional in-person care.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#home" class="hover:text-purple-400 transition">Home</a></li>
+                        <li><a href="#about" class="hover:text-purple-400 transition">About</a></li>
+                        <li><a href="#interactive-medicine" class="hover:text-purple-400 transition">Interactive Medicine</a></li>
+                        <li><a href="#technology" class="hover:text-purple-400 transition">UCCPXaaS Technology</a></li>
+                        <li><a href="#beverly" class="hover:text-purple-400 transition">Meet Beverly</a></li>
+                        <li><a href="#contact" class="hover:text-purple-400 transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li>
+                            <i class="fas fa-phone mr-2"></i>
+                            <a href="tel:8446102639" class="hover:text-purple-400 transition">844-610-BODY</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt mr-2"></i>
+                            2828 Casa Aloma Way<br/>
+                            <span class="ml-6">Winter Park, FL 32791</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Technology & Security</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><i class="fas fa-satellite mr-2 text-blue-400"></i>6G Satellite Network</li>
+                        <li><i class="fas fa-shield-alt mr-2 text-green-400"></i>Military-Grade Encryption</li>
+                        <li><i class="fas fa-hospital-shield mr-2 text-green-400"></i>HIPAA Compliant</li>
+                        <li><i class="fas fa-credit-card mr-2 text-blue-400"></i>PCI DSS Level 1</li>
+                        <li><i class="fas fa-cubes mr-2 text-purple-400"></i>Web 3.0 Blockchain</li>
+                        <li><i class="fas fa-lock mr-2 text-yellow-400"></i>256-bit AES Encryption</li>
+                        <li><i class="fas fa-check mr-2 text-purple-400"></i>Florida Licensed</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2025 Body Wellness Connection, LLC. All rights reserved.</p>
+                <p class="mt-2">Beverly Anne Bond Wicks, APRN - Advanced Practice Registered Nurse</p>
+                <p class="mt-1">Adult Health Nurse Practitioner | Florida Licensed</p>
+                <p class="mt-3 text-xs">
+                    <i class="fas fa-network-wired mr-2"></i>
+                    Powered by UCCPXaaS: Unified Collaborative Communications Platform as a Service
+                </p>
+                <p class="mt-2 text-xs">
+                    This website provides general information and is not a substitute for professional medical advice.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Smooth Scroll Script & Mobile Menu -->
+    <script>
+        // Smooth scroll for all anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    mobileMenu.classList.remove('active');
+                    document.getElementById('mobile-menu-button').classList.remove('active');
+                    
+                    // Smooth scroll to target
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const closeMenuButton = document.getElementById('close-menu');
+        const mobileMenuLinks = document.querySelectorAll('.mobile-menu-link');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            mobileMenuButton.classList.toggle('active');
+        });
+        
+        closeMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.remove('active');
+            mobileMenuButton.classList.remove('active');
+        });
+        
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!mobileMenu.contains(e.target) && !mobileMenuButton.contains(e.target)) {
+                mobileMenu.classList.remove('active');
+                mobileMenuButton.classList.remove('active');
+            }
+        });
+        
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in-up');
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all sections
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+        
+        // Add scroll effect to navbar
+        let lastScroll = 0;
+        const nav = document.querySelector('nav');
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                nav.classList.add('shadow-xl');
+            } else {
+                nav.classList.remove('shadow-xl');
+            }
+            
+            lastScroll = currentScroll;
+        });
+    </script>
+</body>
+</html>
